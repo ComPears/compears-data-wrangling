@@ -39,9 +39,10 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("name: refresh-quality-${{ matrix.country }}-${{ matrix.store }}", workflow)
 
     def test_test_output_is_buffered_to_avoid_fake_actions_annotations(self):
-        for filename in ("ci.yml", "update_stores.yaml"):
-            workflow = (ROOT / ".github/workflows" / filename).read_text()
-            self.assertIn("unittest discover -s tests -t . -v -b", workflow)
+        workflow = (ROOT / ".github/workflows/update_stores.yaml").read_text()
+        self.assertIn("unittest discover -s tests -t . -v -b", workflow)
+        ci = (ROOT / ".github/workflows/ci.yml").read_text()
+        self.assertRegex(ci, r"ComPears/automation/\.github/workflows/python-ci\.yml@[a-f0-9]{40}")
         from scripts.replay_publish_pipeline import publish_steps
         step = next(step for step in publish_steps() if step.name == "Run catalog regression tests")
         self.assertIn("-b", step.command)
