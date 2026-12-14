@@ -15,7 +15,7 @@ concurrency:
 jobs:
   shared_ci:
     name: Scraper shared CI
-    uses: ComPears/automation/.github/workflows/python-ci.yml@96cae77e73735f2060057becd9372fb1f52b03a5 # v1.0.0
+    uses: ComPears/automation/.github/workflows/python-ci.yml@e27b57eb4038516d2c8d2569e246f1252d2752b7 # v1.0.0
 
   test:
     name: test
