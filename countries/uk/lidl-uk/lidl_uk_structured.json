@@ -22,7 +22,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-milk-chocolate-chips/p10055452",
-    "quantityObservedAt": "2026-12-15T19:09:05.737581+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:00.282082+00:00",
     "priceType": "regular",
     "cn": "belbake chips chocolate milk",
     "ik": "tok:belbake|chips-chocolate-milk|100g",
@@ -44,7 +44,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Milk Chocolate Balls In Net",
@@ -69,7 +69,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-milk-chocolate-balls-in-net/p10054858",
-    "quantityObservedAt": "2026-12-15T19:09:06.506242+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:01.624875+00:00",
     "priceType": "regular",
     "cn": "favorina balls chocolate in milk net",
     "ik": "tok:favorina|balls-chocolate-in-milk-net|70g",
@@ -91,7 +91,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Milk Ball",
@@ -116,7 +116,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/terry-s-chocolate-milk-ball/p10054865",
-    "quantityObservedAt": "2026-12-15T19:09:07.369579+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:02.971682+00:00",
     "priceType": "regular",
     "cn": "terry's ball chocolate milk",
     "ik": "tok:terry's|ball-chocolate-milk|145g",
@@ -138,7 +138,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Milk Reindeers",
@@ -163,7 +163,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/maltesers-milk-reindeers/p10054862",
-    "quantityObservedAt": "2026-12-15T19:09:08.220872+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:04.493314+00:00",
     "priceType": "regular",
     "cn": "maltesers milk reindeers",
     "ik": "tok:maltesers|milk-reindeers|59g",
@@ -185,7 +185,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Extra Thick Brandy Cream",
@@ -214,7 +214,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Milk Chocolate Bears",
@@ -239,7 +239,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-milk-chocolate-bears/p10054855",
-    "quantityObservedAt": "2026-12-15T19:09:09.946431+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:07.317877+00:00",
     "priceType": "regular",
     "cn": "favorina bears chocolate milk",
     "ik": "tok:favorina|bears-chocolate-milk|125g",
@@ -261,7 +261,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Milk Chocolate Elf",
@@ -286,7 +286,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-milk-chocolate-elf/p10054856",
-    "quantityObservedAt": "2026-12-15T19:09:10.793354+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:08.727557+00:00",
     "priceType": "regular",
     "cn": "favorina chocolate elf milk",
     "ik": "tok:favorina|chocolate-elf-milk|125g",
@@ -308,7 +308,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Milk Chocolate Santa",
@@ -333,7 +333,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-milk-chocolate-santa/p10054857",
-    "quantityObservedAt": "2026-12-15T19:09:11.627075+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:10.073362+00:00",
     "priceType": "regular",
     "cn": "favorina chocolate milk santa",
     "ik": "tok:favorina|chocolate-milk-santa|125g",
@@ -355,7 +355,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Christmas Post Box Showtopper",
@@ -384,7 +384,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Flaked Almonds",
@@ -409,7 +409,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-flaked-almonds/p10055456",
-    "quantityObservedAt": "2026-12-15T19:09:13.274822+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:12.753922+00:00",
     "priceType": "regular",
     "cn": "belbake almonds flaked",
     "ik": "tok:belbake|almonds-flaked|150g",
@@ -431,7 +431,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Mixed Peel",
@@ -456,7 +456,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-mixed-peel/p10054830",
-    "quantityObservedAt": "2026-12-15T19:09:14.056942+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:14.299541+00:00",
     "priceType": "regular",
     "cn": "belbake mixed peel",
     "ik": "tok:belbake|mixed-peel|200g",
@@ -478,7 +478,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Whole Duck",
@@ -507,7 +507,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Whole Lamb Leg",
@@ -536,7 +536,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Medium Whole Turkey",
@@ -565,7 +565,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Whole Goose",
@@ -594,7 +594,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "White Chocolate Chips",
@@ -619,7 +619,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-white-chocolate-chips/p10055454",
-    "quantityObservedAt": "2026-12-15T19:09:18.529047+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:21.073028+00:00",
     "priceType": "regular",
     "cn": "belbake chips chocolate white",
     "ik": "tok:belbake|chips-chocolate-white|100g",
@@ -641,7 +641,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Plain Flour",
@@ -666,7 +666,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-plain-flour/p10055445",
-    "quantityObservedAt": "2026-12-15T19:09:19.595605+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:22.748252+00:00",
     "priceType": "regular",
     "cn": "belbake flour plain",
     "ik": "tok:belbake|flour-plain|1500g",
@@ -688,7 +688,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "South Africa Sauvignon Blanc Fairtrade",
@@ -717,7 +717,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Stellenbosch Sauvignon Blanc",
@@ -746,7 +746,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Fairtrade Dark Brown Soft Sugar",
@@ -771,7 +771,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-fairtrade-dark-brown-soft-sugar/p10055444",
-    "quantityObservedAt": "2026-12-15T19:09:22.353758+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:26.981366+00:00",
     "priceType": "regular",
     "cn": "belbake brown dark fairtrade soft sugar",
     "ik": "tok:belbake|brown-dark-fairtrade-soft-sugar|1000g",
@@ -793,7 +793,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Fairtrade Light Brown Soft Sugar",
@@ -818,7 +818,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-fairtrade-light-brown-soft-sugar/p10055443",
-    "quantityObservedAt": "2026-12-15T19:09:23.284957+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:28.321489+00:00",
     "priceType": "regular",
     "cn": "belbake brown fairtrade light soft sugar",
     "ik": "tok:belbake|brown-fairtrade-light-soft-sugar|1000g",
@@ -840,7 +840,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Baking Powder",
@@ -865,7 +865,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-baking-powder/p10055450",
-    "quantityObservedAt": "2026-12-15T19:09:24.045872+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:29.517541+00:00",
     "priceType": "regular",
     "cn": "belbake baking powder",
     "ik": "tok:belbake|baking-powder|170g",
@@ -887,7 +887,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Bicarbonate Of Soda Powder",
@@ -912,7 +912,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-bicarbonate-of-soda-powder/p10055449",
-    "quantityObservedAt": "2026-12-15T19:09:24.921935+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:31.716723+00:00",
     "priceType": "regular",
     "cn": "belbake bicarbonate of powder soda",
     "ik": "tok:belbake|bicarbonate-of-powder-soda|200g",
@@ -934,7 +934,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "10 Brie And Cranberry Bites",
@@ -959,7 +959,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-10-brie-and-cranberry-bites/p10056423",
-    "quantityObservedAt": "2026-12-15T19:09:25.780895+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:33.220264+00:00",
     "priceType": "regular",
     "cn": "chef select party 10 and bites brie cranberry",
     "ik": "tok:chef select party|10-and-bites-brie-cranberry|200g",
@@ -981,7 +981,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Sticky Pudding",
@@ -1008,7 +1008,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Ricotta Dessert",
@@ -1037,7 +1037,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Madagascan Vanilla Custard",
@@ -1066,7 +1066,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Raspberry Panacotta",
@@ -1095,7 +1095,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime Cheese Bite Assorted (Sweet Chilli / Brie & Cranberry)",
@@ -1122,7 +1122,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Carrots",
@@ -1149,7 +1149,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Passito",
@@ -1176,7 +1176,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Vemondo Meat Free Mince",
@@ -1205,7 +1205,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Vegetable Spring Rolls",
@@ -1234,7 +1234,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Crispy Chicken Selection",
@@ -1263,7 +1263,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime King Prawn Ring",
@@ -1292,7 +1292,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Medium Basted British Turkey With Giblets",
@@ -1321,7 +1321,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "All Butter Scottish Shortbread Tin",
@@ -1350,7 +1350,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "All Butter Cinnamon Knots",
@@ -1375,7 +1375,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-all-butter-cinnamon-knots/p10055345",
-    "quantityObservedAt": "2026-12-15T19:09:38.312111+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:53.544985+00:00",
     "priceType": "regular",
     "cn": "deluxe all butter cinnamon knots",
     "ik": "tok:deluxe|all-butter-cinnamon-knots|150g",
@@ -1397,7 +1397,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe All Butter Mince Pies 6 Pack",
@@ -1441,7 +1441,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Caster Sugar",
@@ -1466,7 +1466,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-caster-sugar/p10055440",
-    "quantityObservedAt": "2026-12-15T19:09:39.199551+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:54.890257+00:00",
     "priceType": "regular",
     "cn": "belbake caster sugar",
     "ik": "tok:belbake|caster-sugar|1000g",
@@ -1488,7 +1488,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe 2 Luxury All Butter Mince Pies",
@@ -1517,7 +1517,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "All Butter Caramel Knots",
@@ -1542,7 +1542,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-all-butter-caramel-knots/p10055346",
-    "quantityObservedAt": "2026-12-15T19:09:41.153036+00:00",
+    "quantityObservedAt": "2026-12-16T03:59:57.574813+00:00",
     "priceType": "regular",
     "cn": "deluxe all butter caramel knots",
     "ik": "tok:deluxe|all-butter-caramel-knots|150g",
@@ -1564,7 +1564,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Olives",
@@ -1591,7 +1591,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Quality Street Mixed Crème Pouch",
@@ -1616,7 +1616,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/nestle-quality-street-mixed-creme-pouch/p10054859",
-    "quantityObservedAt": "2026-12-15T19:09:42.941252+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:00.461560+00:00",
     "priceType": "regular",
     "cn": "nestlé cr me mixed pouch quality street",
     "ik": "tok:nestlé|cr-me-mixed-pouch-quality-street|281g",
@@ -1638,7 +1638,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Favorina Christmas Pudding",
@@ -1667,7 +1667,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Fresh Squeezed Orange Juice",
@@ -1696,7 +1696,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Turkish Raisins",
@@ -1721,7 +1721,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-turkish-raisins/p10055459",
-    "quantityObservedAt": "2026-12-15T19:09:45.695936+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:05.226579+00:00",
     "priceType": "regular",
     "cn": "belbake raisins turkish",
     "ik": "tok:belbake|raisins-turkish|500g",
@@ -1743,7 +1743,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Greco Beneventano Igt",
@@ -1770,36 +1770,36 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
-    "n": "Large Whole Turkey",
-    "p": "2.29",
+    "n": "Large Basted British Turkey With Giblets",
+    "p": "18.99",
     "o": "",
     "s": "",
-    "l": "https://www.lidl.co.uk/assets/gcp1a57c50c1af247ac96060452d246d1b6.png",
-    "i": "https://www.lidl.co.uk/p/large-whole-turkey/p11385074",
+    "l": "https://www.lidl.co.uk/assets/gcp84e9afc5cf554050820c9d6edbde0970.png",
+    "i": "https://www.lidl.co.uk/p/braemoor-large-basted-british-turkey-with-giblets/p11385182",
     "c": "Other",
     "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/large-whole-turkey/p11385074",
-    "imageUrl": "https://www.lidl.co.uk/assets/gcp1a57c50c1af247ac96060452d246d1b6.png",
-    "retailerProductId": "11385074",
-    "availability": "preorder",
-    "bn": "-",
+    "productUrl": "https://www.lidl.co.uk/p/braemoor-large-basted-british-turkey-with-giblets/p11385182",
+    "imageUrl": "https://www.lidl.co.uk/assets/gcp84e9afc5cf554050820c9d6edbde0970.png",
+    "retailerProductId": "11385182",
+    "availability": "in_stock",
+    "bn": "braemoor",
     "brandSource": "retailer",
     "sourceQuery": "greek yoghurt",
     "sourceUrl": "https://www.lidl.co.uk/q/search?q=greek+yoghurt",
     "sourceMethod": "retailer_product_grid",
     "retailerCategory": "Food",
     "categorySource": "lidl_product_grid",
-    "availabilityText": "In store from 19.12",
+    "availabilityText": "Available in store now",
     "priceType": "regular",
-    "cn": "- large turkey whole",
-    "ik": "tok:-|large-turkey-whole|na",
+    "cn": "braemoor basted british giblets large turkey with",
+    "ik": "tok:braemoor|basted-british-giblets-large-turkey-with|na",
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cucumber",
@@ -1826,7 +1826,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Dried Mixed Fruit",
@@ -1851,7 +1851,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-dried-mixed-fruit/p10054825",
-    "quantityObservedAt": "2026-12-15T19:09:49.271871+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:11.091967+00:00",
     "priceType": "regular",
     "cn": "belbake dried fruit mixed",
     "ik": "tok:belbake|dried-fruit-mixed|500g",
@@ -1873,7 +1873,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Organic Apple Cider Vinegar",
@@ -1902,7 +1902,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Champagne Premier Cru",
@@ -1931,7 +1931,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Pinot Grigio Delle Venezie",
@@ -1939,14 +1939,14 @@
     "o": "Lidl Plus",
     "s": "",
     "l": "https://www.lidl.co.uk/assets/gcp7515a99ffd624a0e8e839ee2ff52978a.png",
-    "i": "https://www.lidl.co.uk/p/giulio-pasotti-pinot-grigio-delle-venezie/p11254954",
+    "i": "https://www.lidl.co.uk/p/deluxe-pinot-grigio-delle-venezie/p11254954",
     "c": "Other",
     "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/giulio-pasotti-pinot-grigio-delle-venezie/p11254954",
+    "productUrl": "https://www.lidl.co.uk/p/deluxe-pinot-grigio-delle-venezie/p11254954",
     "imageUrl": "https://www.lidl.co.uk/assets/gcp7515a99ffd624a0e8e839ee2ff52978a.png",
     "retailerProductId": "11254954",
     "availability": "in_stock",
-    "bn": "giulio pasotti",
+    "bn": "deluxe",
     "brandSource": "retailer",
     "sourceQuery": "apples",
     "sourceUrl": "https://www.lidl.co.uk/q/search?q=apples",
@@ -1955,12 +1955,12 @@
     "categorySource": "lidl_product_grid",
     "availabilityText": "Available in store now",
     "priceType": "loyalty",
-    "cn": "giulio pasotti delle grigio pinot venezie",
-    "ik": "tok:giulio pasotti|delle-grigio-pinot-venezie|na",
+    "cn": "deluxe delle grigio pinot venezie",
+    "ik": "tok:deluxe|delle-grigio-pinot-venezie|na",
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Maris Piper Roast Potatoes With Goose Fat",
@@ -1989,7 +1989,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Potato Skins",
@@ -2016,7 +2016,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "6 Potato Skins With Jalapeno",
@@ -2041,7 +2041,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-6-potato-skins-with-jalapeno/p10056417",
-    "quantityObservedAt": "2026-12-15T19:09:54.556670+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:22.970314+00:00",
     "priceType": "regular",
     "cn": "chef select party jalapeno potato skins with",
     "ik": "tok:chef select party|jalapeno-potato-skins-with|390g",
@@ -2063,7 +2063,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "6 Potato Skins With Cheese & Onion",
@@ -2088,7 +2088,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-6-potato-skins-with-cheese-onion/p10056415",
-    "quantityObservedAt": "2026-12-15T19:09:55.402742+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:24.350039+00:00",
     "priceType": "regular",
     "cn": "chef select party cheese onion potato skins with",
     "ik": "tok:chef select party|cheese-onion-potato-skins-with|390g",
@@ -2110,7 +2110,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "6 Potato Skins With Cheese & Bacon",
@@ -2135,7 +2135,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-6-potato-skins-with-cheese-bacon/p10056416",
-    "quantityObservedAt": "2026-12-15T19:09:56.359811+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:25.713723+00:00",
     "priceType": "regular",
     "cn": "chef select party bacon cheese potato skins with",
     "ik": "tok:chef select party|bacon-cheese-potato-skins-with|390g",
@@ -2157,7 +2157,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Loose Vine Tomatoes",
@@ -2184,7 +2184,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime Mini Bakes Assorted (Steak / Festive/ Cheese & Onion)",
@@ -2211,7 +2211,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Spiced Biscuits",
@@ -2236,7 +2236,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-spiced-biscuits/p10055362",
-    "quantityObservedAt": "2026-12-15T19:09:59.211354+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:30.446350+00:00",
     "priceType": "regular",
     "cn": "favorina biscuits spiced",
     "ik": "tok:favorina|biscuits-spiced|600g",
@@ -2258,7 +2258,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Spiced Glazed Biscuits With Milk Chocolate",
@@ -2283,7 +2283,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-spiced-glazed-biscuits-with-milk-chocolate/p10055322",
-    "quantityObservedAt": "2026-12-15T19:10:00.088231+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:31.782519+00:00",
     "priceType": "regular",
     "cn": "favorina biscuits chocolate glazed milk spiced with",
     "ik": "tok:favorina|biscuits-chocolate-glazed-milk-spiced-with|200g",
@@ -2305,7 +2305,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Brussels Sprouts",
@@ -2332,7 +2332,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Prosecco Spumante Dop",
@@ -2361,7 +2361,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Maribel Conserve Assorted",
@@ -2390,36 +2390,36 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
-    "n": "Large Basted British Turkey With Giblets",
-    "p": "18.99",
+    "n": "Large Whole Turkey",
+    "p": "2.29",
     "o": "",
     "s": "",
-    "l": "https://www.lidl.co.uk/assets/gcp84e9afc5cf554050820c9d6edbde0970.png",
-    "i": "https://www.lidl.co.uk/p/braemoor-large-basted-british-turkey-with-giblets/p11385182",
+    "l": "https://www.lidl.co.uk/assets/gcp1a57c50c1af247ac96060452d246d1b6.png",
+    "i": "https://www.lidl.co.uk/p/large-whole-turkey/p11385074",
     "c": "Other",
     "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/braemoor-large-basted-british-turkey-with-giblets/p11385182",
-    "imageUrl": "https://www.lidl.co.uk/assets/gcp84e9afc5cf554050820c9d6edbde0970.png",
-    "retailerProductId": "11385182",
-    "availability": "in_stock",
-    "bn": "braemoor",
+    "productUrl": "https://www.lidl.co.uk/p/large-whole-turkey/p11385074",
+    "imageUrl": "https://www.lidl.co.uk/assets/gcp1a57c50c1af247ac96060452d246d1b6.png",
+    "retailerProductId": "11385074",
+    "availability": "preorder",
+    "bn": "-",
     "brandSource": "retailer",
     "sourceQuery": "chicken breast",
     "sourceUrl": "https://www.lidl.co.uk/q/search?q=chicken+breast",
     "sourceMethod": "retailer_product_grid",
     "retailerCategory": "Food",
     "categorySource": "lidl_product_grid",
-    "availabilityText": "Available in store now",
+    "availabilityText": "In store from 19.12",
     "priceType": "regular",
-    "cn": "braemoor basted british giblets large turkey with",
-    "ik": "tok:braemoor|basted-british-giblets-large-turkey-with|na",
+    "cn": "- large turkey whole",
+    "ik": "tok:-|large-turkey-whole|na",
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Small Basted British Turkey With Giblets",
@@ -2448,7 +2448,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Slow Cooked Beef Shin With Red Wine And Bone Marrow Jus",
@@ -2477,7 +2477,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "8 Chicken Bao Buns",
@@ -2502,7 +2502,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-8-chicken-bao-buns/p10056420",
-    "quantityObservedAt": "2026-12-15T19:10:06.030095+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:41.770135+00:00",
     "priceType": "regular",
     "cn": "chef select party bao buns chicken",
     "ik": "tok:chef select party|bao-buns-chicken|224g",
@@ -2524,7 +2524,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Mince Tarts",
@@ -2551,7 +2551,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Favorina Mince Pies 6 Pack",
@@ -2595,7 +2595,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Favorina Mince Pies 12 Pack",
@@ -2639,7 +2639,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Spiced Brandy Mincemeat",
@@ -2664,7 +2664,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-spiced-brandy-mincemeat/p10054827",
-    "quantityObservedAt": "2026-12-15T19:10:07.820948+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:44.474298+00:00",
     "priceType": "regular",
     "cn": "deluxe brandy mincemeat spiced",
     "ik": "tok:deluxe|brandy-mincemeat-spiced|411g",
@@ -2686,7 +2686,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "10 Bacon Mac & Cheese Bites",
@@ -2711,7 +2711,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-10-bacon-mac-cheese-bites/p10056422",
-    "quantityObservedAt": "2026-12-15T19:10:08.666243+00:00",
+    "quantityObservedAt": "2026-12-16T04:00:45.807875+00:00",
     "priceType": "regular",
     "cn": "chef select party 10 bacon bites cheese mac",
     "ik": "tok:chef select party|10-bacon-bites-cheese-mac|200g",
@@ -2733,7 +2733,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime Pigs In Blankets",
@@ -2762,7 +2762,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "British Pork Sausagemeat",
@@ -2791,7 +2791,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Rspca Cocktail Sausages",
@@ -2820,34 +2820,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
-  },
-  {
-    "n": "Dry Cured Gammon Joint With Crackling",
-    "p": "9.99",
-    "o": "",
-    "s": "",
-    "l": "https://www.lidl.co.uk/assets/gcp8f5ee2fb0e3c4d1688753230ff468dd9.png",
-    "i": "https://www.lidl.co.uk/p/dry-cured-gammon-joint-with-crackling/p11809214",
-    "c": "Other",
-    "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/dry-cured-gammon-joint-with-crackling/p11809214",
-    "imageUrl": "https://www.lidl.co.uk/assets/gcp8f5ee2fb0e3c4d1688753230ff468dd9.png",
-    "retailerProductId": "11809214",
-    "availability": "in_stock",
-    "sourceQuery": "sausages",
-    "sourceUrl": "https://www.lidl.co.uk/q/search?q=sausages",
-    "sourceMethod": "retailer_product_grid",
-    "retailerCategory": "Food",
-    "categorySource": "lidl_product_grid",
-    "availabilityText": "Available in store now",
-    "priceType": "regular",
-    "cn": "crackling cured dry gammon joint with",
-    "ik": "tok:unknown|crackling-cured-dry-gammon-joint-with|na",
-    "schemaVersion": 2,
-    "country": "uk",
-    "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cured Ham Joint",
@@ -2874,7 +2847,34 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
+  },
+  {
+    "n": "Dry Cured Gammon Joint With Crackling",
+    "p": "9.99",
+    "o": "",
+    "s": "",
+    "l": "https://www.lidl.co.uk/assets/gcp8f5ee2fb0e3c4d1688753230ff468dd9.png",
+    "i": "https://www.lidl.co.uk/p/dry-cured-gammon-joint-with-crackling/p11809214",
+    "c": "Other",
+    "currency": "GBP",
+    "productUrl": "https://www.lidl.co.uk/p/dry-cured-gammon-joint-with-crackling/p11809214",
+    "imageUrl": "https://www.lidl.co.uk/assets/gcp8f5ee2fb0e3c4d1688753230ff468dd9.png",
+    "retailerProductId": "11809214",
+    "availability": "in_stock",
+    "sourceQuery": "sausages",
+    "sourceUrl": "https://www.lidl.co.uk/q/search?q=sausages",
+    "sourceMethod": "retailer_product_grid",
+    "retailerCategory": "Food",
+    "categorySource": "lidl_product_grid",
+    "availabilityText": "Available in store now",
+    "priceType": "regular",
+    "cn": "crackling cured dry gammon joint with",
+    "ik": "tok:unknown|crackling-cured-dry-gammon-joint-with|na",
+    "schemaVersion": 2,
+    "country": "uk",
+    "retailer": "lidl-uk",
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Birchwood Maple Cured Legbed With Crackling (Gammon Joint)",
@@ -2901,7 +2901,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Birchwood Unsmoked Gammon Joint",
@@ -2928,7 +2928,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Birchwood Smoked Gammon Joint",
@@ -2955,7 +2955,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Xxl Pigs In Blankets",
@@ -2984,7 +2984,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Premium Smoked Salmon Slices",
@@ -3011,36 +3011,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
-  },
-  {
-    "n": "Hot Honey Smoked Salmon",
-    "p": "9.99",
-    "o": "",
-    "s": "",
-    "l": "https://www.lidl.co.uk/assets/gcpeb4745d87f6d4170a2670e2a4eef4e47.png",
-    "i": "https://www.lidl.co.uk/p/deluxe-hot-honey-smoked-salmon/p11398341",
-    "c": "Meat & Seafood",
-    "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/deluxe-hot-honey-smoked-salmon/p11398341",
-    "imageUrl": "https://www.lidl.co.uk/assets/gcpeb4745d87f6d4170a2670e2a4eef4e47.png",
-    "retailerProductId": "11398341",
-    "availability": "preorder",
-    "bn": "deluxe",
-    "brandSource": "retailer",
-    "sourceQuery": "salmon",
-    "sourceUrl": "https://www.lidl.co.uk/q/search?q=salmon",
-    "sourceMethod": "retailer_product_grid",
-    "retailerCategory": "Food",
-    "categorySource": "lidl_product_grid",
-    "availabilityText": "In store from 19.12",
-    "priceType": "regular",
-    "cn": "deluxe honey hot salmon smoked",
-    "ik": "tok:deluxe|honey-hot-salmon-smoked|na",
-    "schemaVersion": 2,
-    "country": "uk",
-    "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Lightly Smoked Scottish Salmon Side",
@@ -3069,7 +3040,36 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
+  },
+  {
+    "n": "Hot Honey Smoked Salmon",
+    "p": "9.99",
+    "o": "",
+    "s": "",
+    "l": "https://www.lidl.co.uk/assets/gcpeb4745d87f6d4170a2670e2a4eef4e47.png",
+    "i": "https://www.lidl.co.uk/p/deluxe-hot-honey-smoked-salmon/p11398341",
+    "c": "Meat & Seafood",
+    "currency": "GBP",
+    "productUrl": "https://www.lidl.co.uk/p/deluxe-hot-honey-smoked-salmon/p11398341",
+    "imageUrl": "https://www.lidl.co.uk/assets/gcpeb4745d87f6d4170a2670e2a4eef4e47.png",
+    "retailerProductId": "11398341",
+    "availability": "preorder",
+    "bn": "deluxe",
+    "brandSource": "retailer",
+    "sourceQuery": "salmon",
+    "sourceUrl": "https://www.lidl.co.uk/q/search?q=salmon",
+    "sourceMethod": "retailer_product_grid",
+    "retailerCategory": "Food",
+    "categorySource": "lidl_product_grid",
+    "availabilityText": "In store from 19.12",
+    "priceType": "regular",
+    "cn": "deluxe honey hot salmon smoked",
+    "ik": "tok:deluxe|honey-hot-salmon-smoked|na",
+    "schemaVersion": 2,
+    "country": "uk",
+    "retailer": "lidl-uk",
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Prawns In Crispy Coating",
@@ -3096,7 +3096,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Side Of Salmon",
@@ -3125,7 +3125,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cooked And Peeled Jumbo King Prawns",
@@ -3154,7 +3154,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chef Select Party Fish Food Selection",
@@ -3181,7 +3181,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Glazed Gammon Joint (Orange / Honey)",
@@ -3208,7 +3208,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Premium Macaroni",
@@ -3237,7 +3237,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Panettone With Pistachios",
@@ -3266,7 +3266,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Classico Panettone",
@@ -3291,7 +3291,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-classico-panettone/p10055353",
-    "quantityObservedAt": "2026-12-15T19:10:25.542957+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:14.702061+00:00",
     "priceType": "regular",
     "cn": "deluxe classico panettone",
     "ik": "tok:deluxe|classico-panettone|750g",
@@ -3313,7 +3313,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Tiramisu Style Panettone",
@@ -3338,7 +3338,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-tiramisu-style-panettone/p10055354",
-    "quantityObservedAt": "2026-12-15T19:10:26.414160+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:16.205882+00:00",
     "priceType": "regular",
     "cn": "deluxe panettone style tiramisu",
     "ik": "tok:deluxe|panettone-style-tiramisu|800g",
@@ -3360,7 +3360,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Spiced Glazed Biscuits With Dark Chocolate",
@@ -3385,7 +3385,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-spiced-glazed-biscuits-with-dark-chocolate/p10055323",
-    "quantityObservedAt": "2026-12-15T19:10:27.285738+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:17.881213+00:00",
     "priceType": "regular",
     "cn": "favorina biscuits chocolate dark glazed spiced with",
     "ik": "tok:favorina|biscuits-chocolate-dark-glazed-spiced-with|200g",
@@ -3407,7 +3407,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Celebrations Tub",
@@ -3432,7 +3432,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/celebrations-celebrations-tub/p10054845",
-    "quantityObservedAt": "2026-12-15T19:10:28.240050+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:19.219145+00:00",
     "priceType": "loyalty",
     "cn": "celebrations tub",
     "ik": "tok:celebrations|tub|500g",
@@ -3454,7 +3454,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Panettone",
@@ -3479,7 +3479,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-chocolate-panettone/p10055351",
-    "quantityObservedAt": "2026-12-15T19:10:29.009813+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:20.571556+00:00",
     "priceType": "regular",
     "cn": "deluxe chocolate panettone",
     "ik": "tok:deluxe|chocolate-panettone|800g",
@@ -3501,7 +3501,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Stollen With Marzipan",
@@ -3526,7 +3526,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-stollen-with-marzipan/p10055318",
-    "quantityObservedAt": "2026-12-15T19:10:29.853708+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:22.347419+00:00",
     "priceType": "regular",
     "cn": "favorina marzipan stollen with",
     "ik": "tok:favorina|marzipan-stollen-with|750g",
@@ -3548,7 +3548,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Nescafé Dolce Gusto Coffee Capsules",
@@ -3577,7 +3577,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cocoa Powder",
@@ -3602,7 +3602,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-cocoa-powder/p10055451",
-    "quantityObservedAt": "2026-12-15T19:10:31.515556+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:25.013629+00:00",
     "priceType": "regular",
     "cn": "belbake cocoa powder",
     "ik": "tok:belbake|cocoa-powder|250g",
@@ -3624,7 +3624,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Pepsi Max",
@@ -3653,7 +3653,7 @@
     "brandSource": "known_name",
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Fresh Macarons 12 X 12g",
@@ -3697,7 +3697,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Schoco-Bons",
@@ -3722,7 +3722,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/kinder-schoco-bons/p10054851",
-    "quantityObservedAt": "2026-12-15T19:10:33.260697+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:27.721274+00:00",
     "priceType": "regular",
     "cn": "kinder bons schoco",
     "ik": "tok:kinder|bons-schoco|200g",
@@ -3744,7 +3744,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Prosecco Spumante",
@@ -3771,7 +3771,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Champagne Brut",
@@ -3800,7 +3800,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Vanilla Extract",
@@ -3825,7 +3825,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-vanilla-extract/p10055448",
-    "quantityObservedAt": "2026-12-15T19:10:35.918442+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:31.969756+00:00",
     "priceType": "regular",
     "cn": "belbake extract vanilla",
     "ik": "tok:belbake|extract-vanilla|38ml",
@@ -3847,7 +3847,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Icing Sugar",
@@ -3872,7 +3872,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-icing-sugar/p10055441",
-    "quantityObservedAt": "2026-12-15T19:10:36.755181+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:33.309703+00:00",
     "priceType": "regular",
     "cn": "belbake icing sugar",
     "ik": "tok:belbake|icing-sugar|500g",
@@ -3894,7 +3894,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Demerara Sugar",
@@ -3919,7 +3919,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-demerara-sugar/p10055442",
-    "quantityObservedAt": "2026-12-15T19:10:37.599230+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:34.650619+00:00",
     "priceType": "regular",
     "cn": "belbake demerara sugar",
     "ik": "tok:belbake|demerara-sugar|1000g",
@@ -3941,7 +3941,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Strawberry Candy Canes",
@@ -3966,7 +3966,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-strawberry-candy-canes/p10054860",
-    "quantityObservedAt": "2026-12-15T19:10:38.479373+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:35.991073+00:00",
     "priceType": "regular",
     "cn": "favorina candy canes strawberry",
     "ik": "tok:favorina|candy-canes-strawberry|144g",
@@ -3988,7 +3988,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Brazilian Shower Gels Salted Caramel / Floral",
@@ -4017,7 +4017,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Brownies Assorted",
@@ -4046,7 +4046,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Sweet Pointed Red Pepper",
@@ -4073,7 +4073,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Antipasti Platter",
@@ -4102,7 +4102,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Mini Panettone",
@@ -4127,7 +4127,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-chocolate-mini-panettone/p10055350",
-    "quantityObservedAt": "2026-12-15T19:10:43.141303+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:43.154971+00:00",
     "priceType": "regular",
     "cn": "deluxe chocolate mini panettone",
     "ik": "tok:deluxe|chocolate-mini-panettone|100g",
@@ -4149,7 +4149,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "New Zealand Pinot Grigio Gisborne",
@@ -4176,7 +4176,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "New Zealand Sauvignon Blanc Awatere Valley",
@@ -4205,7 +4205,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Fosters Lager",
@@ -4232,7 +4232,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Dark Chocolate Chips",
@@ -4257,7 +4257,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-dark-chocolate-chips/p10055453",
-    "quantityObservedAt": "2026-12-15T19:10:46.842535+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:49.110409+00:00",
     "priceType": "regular",
     "cn": "belbake chips chocolate dark",
     "ik": "tok:belbake|chips-chocolate-dark|100g",
@@ -4279,7 +4279,34 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
+  },
+  {
+    "n": "Prawn Toasties / King Prawns In Duvets",
+    "p": "3.39",
+    "o": "Lidl Plus",
+    "s": "",
+    "l": "https://www.lidl.co.uk/assets/gcp735b5919764e43bfafca61a28527bd5f.png",
+    "i": "https://www.lidl.co.uk/p/prawn-toasties-king-prawns-in-duvets/p11690967",
+    "c": "Meat & Seafood",
+    "currency": "GBP",
+    "productUrl": "https://www.lidl.co.uk/p/prawn-toasties-king-prawns-in-duvets/p11690967",
+    "imageUrl": "https://www.lidl.co.uk/assets/gcp735b5919764e43bfafca61a28527bd5f.png",
+    "retailerProductId": "11690967",
+    "availability": "in_stock",
+    "sourceQuery": "crisps",
+    "sourceUrl": "https://www.lidl.co.uk/q/search?q=crisps",
+    "sourceMethod": "retailer_product_grid",
+    "retailerCategory": "Food",
+    "categorySource": "lidl_product_grid",
+    "availabilityText": "Available in store now",
+    "priceType": "loyalty",
+    "cn": "duvets in king prawn prawns toasties",
+    "ik": "tok:unknown|duvets-in-king-prawn-prawns-toasties|na",
+    "schemaVersion": 2,
+    "country": "uk",
+    "retailer": "lidl-uk",
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Chocolate Pinecones",
@@ -4306,7 +4333,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Pralines With Crunchy Hazelnut Filling",
@@ -4331,7 +4358,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-chocolate-pralines-with-crunchy-hazelnut-filling/p10054846",
-    "quantityObservedAt": "2026-12-15T19:10:48.584468+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:53.425421+00:00",
     "priceType": "regular",
     "cn": "favorina chocolate crunchy filling hazelnut pralines with",
     "ik": "tok:favorina|chocolate-crunchy-filling-hazelnut-pralines-with|200g",
@@ -4353,7 +4380,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Lübecker Marzipan Dark Chocolate",
@@ -4378,7 +4405,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-lubecker-marzipan-dark-chocolate/p10055330",
-    "quantityObservedAt": "2026-12-15T19:10:49.477107+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:54.718256+00:00",
     "priceType": "regular",
     "cn": "favorina becker chocolate dark marzipan",
     "ik": "tok:favorina|becker-chocolate-dark-marzipan|125g",
@@ -4400,7 +4427,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Macarons With Strawberry & Mango",
@@ -4425,7 +4452,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/deluxe-chocolate-macarons-with-strawberry-mango/p10056406",
-    "quantityObservedAt": "2026-12-15T19:10:50.551363+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:56.068967+00:00",
     "priceType": "regular",
     "cn": "deluxe chocolate macarons mango strawberry with",
     "ik": "tok:deluxe|chocolate-macarons-mango-strawberry-with|135g",
@@ -4447,7 +4474,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Quality Street Matchmakers Mint",
@@ -4472,7 +4499,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/nestle-quality-street-matchmakers-mint/p10054849",
-    "quantityObservedAt": "2026-12-15T19:10:51.707908+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:57.415222+00:00",
     "priceType": "regular",
     "cn": "nestlé matchmakers mint quality street",
     "ik": "tok:nestlé|matchmakers-mint-quality-street|110g",
@@ -4494,7 +4521,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Mini Crispy Santas",
@@ -4519,7 +4546,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/m-m-mini-crispy-santas/p10054863",
-    "quantityObservedAt": "2026-12-15T19:10:52.584080+00:00",
+    "quantityObservedAt": "2026-12-16T04:01:58.777485+00:00",
     "priceType": "regular",
     "cn": "m&m crispy mini santas",
     "ik": "tok:m&m|crispy-mini-santas|59g",
@@ -4541,7 +4568,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Red Santa Filled With Sweets",
@@ -4564,7 +4591,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/red-santa-filled-with-sweets/p10054867",
-    "quantityObservedAt": "2026-12-15T19:10:53.729646+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:00.218187+00:00",
     "priceType": "regular",
     "cn": "filled red santa sweets with",
     "ik": "tok:unknown|filled-red-santa-sweets-with|298g",
@@ -4586,7 +4613,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Santa Filled With Sweets",
@@ -4609,7 +4636,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/santa-filled-with-sweets/p10054868",
-    "quantityObservedAt": "2026-12-15T19:10:54.688186+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:01.698324+00:00",
     "priceType": "regular",
     "cn": "filled santa sweets with",
     "ik": "tok:unknown|filled-santa-sweets-with|298g",
@@ -4631,7 +4658,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Lübecker Marzipan Rum",
@@ -4656,7 +4683,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-lubecker-marzipan-rum/p10055331",
-    "quantityObservedAt": "2026-12-15T19:10:55.469843+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:03.246290+00:00",
     "priceType": "regular",
     "cn": "favorina becker marzipan rum",
     "ik": "tok:favorina|becker-marzipan-rum|125g",
@@ -4678,7 +4705,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Filled Christmas Puddings",
@@ -4705,7 +4732,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Iced Cream Roulade",
@@ -4734,7 +4761,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Biscuits With Coconut",
@@ -4759,7 +4786,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-biscuits-with-coconut/p10055319",
-    "quantityObservedAt": "2026-12-15T19:10:58.499510+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:07.679484+00:00",
     "priceType": "regular",
     "cn": "favorina biscuits coconut with",
     "ik": "tok:favorina|biscuits-coconut-with|600g",
@@ -4781,7 +4808,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Biscuits With Almond",
@@ -4806,7 +4833,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-biscuits-with-almond/p10055320",
-    "quantityObservedAt": "2026-12-15T19:10:59.284385+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:09.644361+00:00",
     "priceType": "regular",
     "cn": "favorina almond biscuits with",
     "ik": "tok:favorina|almond-biscuits-with|600g",
@@ -4828,7 +4855,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Marzipan Stollen Bites Classic",
@@ -4853,7 +4880,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-marzipan-stollen-bites-classic/p10055304",
-    "quantityObservedAt": "2026-12-15T19:11:00.198682+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:10.982147+00:00",
     "priceType": "regular",
     "cn": "favorina bites classic marzipan stollen",
     "ik": "tok:favorina|bites-classic-marzipan-stollen|350g",
@@ -4875,7 +4902,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Nürnberger Lebkuchen Gingerbread Rounds",
@@ -4900,7 +4927,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-nurnberger-lebkuchen-gingerbread-rounds/p10055329",
-    "quantityObservedAt": "2026-12-15T19:11:01.422028+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:12.319047+00:00",
     "priceType": "regular",
     "cn": "favorina gingerbread lebkuchen rnberger rounds",
     "ik": "tok:favorina|gingerbread-lebkuchen-rnberger-rounds|300g",
@@ -4922,7 +4949,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Stollen Cookies",
@@ -4947,7 +4974,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-stollen-cookies/p10055337",
-    "quantityObservedAt": "2026-12-15T19:11:02.201229+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:13.896537+00:00",
     "priceType": "regular",
     "cn": "favorina cookies stollen",
     "ik": "tok:favorina|cookies-stollen|280g",
@@ -4969,7 +4996,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Iced Christmas Cake",
@@ -4994,7 +5021,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-iced-christmas-cake/p10055341",
-    "quantityObservedAt": "2026-12-15T19:11:03.035811+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:15.384232+00:00",
     "priceType": "regular",
     "cn": "favorina cake christmas iced",
     "ik": "tok:favorina|cake-christmas-iced|907g",
@@ -5016,7 +5043,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Pepperoni Pizza Foccacia",
@@ -5043,7 +5070,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Spicy Halloumi Style Fries",
@@ -5068,7 +5095,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-spicy-halloumi-style-fries/p10056428",
-    "quantityObservedAt": "2026-12-15T19:11:04.682996+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:18.457815+00:00",
     "priceType": "regular",
     "cn": "chef select party fries halloumi spicy style",
     "ik": "tok:chef select party|fries-halloumi-spicy-style|238g",
@@ -5090,7 +5117,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Classic Halloumi Style Fries",
@@ -5115,7 +5142,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-classic-halloumi-style-fries/p10056429",
-    "quantityObservedAt": "2026-12-15T19:11:05.563979+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:19.806456+00:00",
     "priceType": "regular",
     "cn": "chef select party classic fries halloumi style",
     "ik": "tok:chef select party|classic-fries-halloumi-style|238g",
@@ -5137,7 +5164,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "2 Footlong Pigs In Blankets",
@@ -5166,7 +5193,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chef Select Party Sticks (8x Mozzarella Sticks / 8x Italian Style Sticks / 8x Garlic & Herb Sticks)",
@@ -5193,7 +5220,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime Indian Selection 24 Piece",
@@ -5237,7 +5264,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chef Select Party Halloumi Selection (8x Halloumi Nuggets / 8x Spicy Halloumi Fries / 8x Halloumi Fries)",
@@ -5264,7 +5291,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime Chicken Bites (12x Tandoori / 12x Katsu / 12x BBQ)",
@@ -5291,34 +5318,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
-  },
-  {
-    "n": "Prawn Toasties / King Prawns In Duvets",
-    "p": "3.39",
-    "o": "Lidl Plus",
-    "s": "",
-    "l": "https://www.lidl.co.uk/assets/gcp735b5919764e43bfafca61a28527bd5f.png",
-    "i": "https://www.lidl.co.uk/p/prawn-toasties-king-prawns-in-duvets/p11690967",
-    "c": "Meat & Seafood",
-    "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/prawn-toasties-king-prawns-in-duvets/p11690967",
-    "imageUrl": "https://www.lidl.co.uk/assets/gcp735b5919764e43bfafca61a28527bd5f.png",
-    "retailerProductId": "11690967",
-    "availability": "in_stock",
-    "sourceQuery": "frozen chips",
-    "sourceUrl": "https://www.lidl.co.uk/q/search?q=frozen+chips",
-    "sourceMethod": "retailer_product_grid",
-    "retailerCategory": "Food",
-    "categorySource": "lidl_product_grid",
-    "availabilityText": "Available in store now",
-    "priceType": "loyalty",
-    "cn": "duvets in king prawn prawns toasties",
-    "ik": "tok:unknown|duvets-in-king-prawn-prawns-toasties|na",
-    "schemaVersion": 2,
-    "country": "uk",
-    "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Partytime 12 Tempura King Prawns",
@@ -5347,7 +5347,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Whole Chestnuts",
@@ -5372,7 +5372,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/newgate-whole-chestnuts/p10054840",
-    "quantityObservedAt": "2026-12-15T19:11:12.209755+00:00",
+    "quantityObservedAt": "2026-12-16T04:02:28.251112+00:00",
     "priceType": "regular",
     "cn": "newgate chestnuts whole",
     "ik": "tok:newgate|chestnuts-whole|180g",
@@ -5394,7 +5394,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Dried Fruit Bread (Fig & Almond / Date & Nut)",
@@ -5421,7 +5421,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cotes De Provence Premium Wine",
@@ -5448,7 +5448,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Pouilly-Fumé Aoc",
@@ -5475,7 +5475,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Amarone Della Valpolicella",
@@ -5502,7 +5502,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Shiraz Barossa Valley",
@@ -5531,7 +5531,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Prosecco Treviso Doc Spumante Gold",
@@ -5560,7 +5560,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Australia Merlot Limestone Coast",
@@ -5589,7 +5589,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Codorniu Cava 150",
@@ -5616,7 +5616,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Duca Di Sasseta Viognier Terre Sicili",
@@ -5643,7 +5643,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chile Chardonnay Reserva Privada",
@@ -5672,7 +5672,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Gavi Docg",
@@ -5699,7 +5699,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chile Sauvignon Blanc Reserva Privada",
@@ -5728,7 +5728,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Primitivo Di Manduria Doc",
@@ -5757,7 +5757,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Argentina Malbec Rosé Mendoza",
@@ -5786,7 +5786,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Australian Riverland Viognier",
@@ -5815,7 +5815,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cremant De Loire Blanc Bio AOP, 0,75l",
@@ -5857,7 +5857,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Origen Roussanne Reserva",
@@ -5884,7 +5884,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Merlot Reserva",
@@ -5913,7 +5913,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Highland Single Malt",
@@ -5942,7 +5942,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Speyside Single Malt",
@@ -5971,7 +5971,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Budweiser Lager",
@@ -5998,7 +5998,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Corona Extra Premium Lager",
@@ -6025,7 +6025,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Stella Artois Lager 4.6%",
@@ -6052,7 +6052,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Islay Single Malt",
@@ -6081,7 +6081,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "South Africa Chenin Blanc Paarl",
@@ -6089,14 +6089,14 @@
     "o": "Lidl Plus",
     "s": "",
     "l": "https://www.lidl.co.uk/assets/gcpee2eb7d7fb4b4fdca70261f493a94759.png",
-    "i": "https://www.lidl.co.uk/p/cimarosa-south-africa-chenin-blanc-paarl/p11253179",
+    "i": "https://www.lidl.co.uk/p/deluxe-south-africa-chenin-blanc-paarl/p11253179",
     "c": "Other",
     "currency": "GBP",
-    "productUrl": "https://www.lidl.co.uk/p/cimarosa-south-africa-chenin-blanc-paarl/p11253179",
+    "productUrl": "https://www.lidl.co.uk/p/deluxe-south-africa-chenin-blanc-paarl/p11253179",
     "imageUrl": "https://www.lidl.co.uk/assets/gcpee2eb7d7fb4b4fdca70261f493a94759.png",
     "retailerProductId": "11253179",
     "availability": "in_stock",
-    "bn": "cimarosa",
+    "bn": "deluxe",
     "brandSource": "retailer",
     "sourceQuery": "beer",
     "sourceUrl": "https://www.lidl.co.uk/q/search?q=beer",
@@ -6105,12 +6105,12 @@
     "categorySource": "lidl_product_grid",
     "availabilityText": "Available in store now",
     "priceType": "loyalty",
-    "cn": "cimarosa africa blanc chenin paarl south",
-    "ik": "tok:cimarosa|africa-blanc-chenin-paarl-south|na",
+    "cn": "deluxe africa blanc chenin paarl south",
+    "ik": "tok:deluxe|africa-blanc-chenin-paarl-south|na",
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Duca Di Sasseta Primitivo",
@@ -6137,7 +6137,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Xxl Raw Jumbo King Prawns",
@@ -6166,7 +6166,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "10 King Prawn Selection",
@@ -6195,7 +6195,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "8 Crispy Prawn Gyoza",
@@ -6220,7 +6220,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-8-crispy-prawn-gyoza/p10056426",
-    "quantityObservedAt": "2026-12-15T19:11:45.467167+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:20.435951+00:00",
     "priceType": "regular",
     "cn": "chef select party crispy gyoza prawn",
     "ik": "tok:chef select party|crispy-gyoza-prawn|206g",
@@ -6242,7 +6242,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Cabernet Sauvignon Reserva Privada",
@@ -6271,7 +6271,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Malbec Uco Valley",
@@ -6300,7 +6300,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Luxury Rich Fruit Cake",
@@ -6329,7 +6329,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Marshmallows",
@@ -6358,7 +6358,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Peppermint Candy Canes",
@@ -6383,7 +6383,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-peppermint-candy-canes/p10054861",
-    "quantityObservedAt": "2026-12-15T19:11:50.198808+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:27.070181+00:00",
     "priceType": "regular",
     "cn": "favorina candy canes peppermint",
     "ik": "tok:favorina|candy-canes-peppermint|144g",
@@ -6405,7 +6405,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Marshmallow Christmas Trees",
@@ -6430,7 +6430,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-marshmallow-christmas-trees/p10054869",
-    "quantityObservedAt": "2026-12-15T19:11:50.958846+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:28.439591+00:00",
     "priceType": "regular",
     "cn": "favorina christmas marshmallow trees",
     "ik": "tok:favorina|christmas-marshmallow-trees|250g",
@@ -6452,7 +6452,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Deluxe Luxury All Over Iced Christmas Cake",
@@ -6481,7 +6481,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Chocolate Pralines With Crunchy Milk Filling",
@@ -6506,7 +6506,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/favorina-chocolate-pralines-with-crunchy-milk-filling/p10054847",
-    "quantityObservedAt": "2026-12-15T19:11:52.566957+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:31.358341+00:00",
     "priceType": "regular",
     "cn": "favorina chocolate crunchy filling milk pralines with",
     "ik": "tok:favorina|chocolate-crunchy-filling-milk-pralines-with|200g",
@@ -6528,7 +6528,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Bao Buns",
@@ -6555,7 +6555,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "8 Vegetable Bao Buns",
@@ -6580,7 +6580,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/chef-select-party-8-vegetable-bao-buns/p10056418",
-    "quantityObservedAt": "2026-12-15T19:11:54.223778+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:34.474263+00:00",
     "priceType": "regular",
     "cn": "chef select party bao buns vegetable",
     "ik": "tok:chef select party|bao-buns-vegetable|224g",
@@ -6602,7 +6602,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Maple & Pecan Plait",
@@ -6629,7 +6629,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Small Whole Turkey",
@@ -6658,7 +6658,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Xxl Beef Roasting Joint",
@@ -6685,7 +6685,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Aberdeen Angus Beef Joint",
@@ -6714,7 +6714,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Xxl Boneless Dry Aged British Beef Rib Joint",
@@ -6743,7 +6743,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Xxl 4 Beef Ribeye Steaks",
@@ -6770,7 +6770,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "British Lamb Guard Of Honour With A Provençal Herb Rub And Redcurrant And Ruby Port Glaze",
@@ -6799,7 +6799,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "British Slow Cooked Duck",
@@ -6828,7 +6828,7 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Desiccated Coconut",
@@ -6853,7 +6853,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-desiccated-coconut/p10055457",
-    "quantityObservedAt": "2026-12-15T19:12:02.873727+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:47.412668+00:00",
     "priceType": "regular",
     "cn": "belbake coconut desiccated",
     "ik": "tok:belbake|coconut-desiccated|170g",
@@ -6875,7 +6875,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Ground Almonds",
@@ -6900,7 +6900,7 @@
     "availabilityText": "Available in store now",
     "quantitySource": "retailer_product_description",
     "quantitySourceUrl": "https://www.lidl.co.uk/p/belbake-ground-almonds/p10055458",
-    "quantityObservedAt": "2026-12-15T19:12:03.765230+00:00",
+    "quantityObservedAt": "2026-12-16T04:03:48.775609+00:00",
     "priceType": "regular",
     "cn": "belbake almonds ground",
     "ik": "tok:belbake|almonds-ground|150g",
@@ -6922,7 +6922,7 @@
     },
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   },
   {
     "n": "Demi Baguette",
@@ -6949,6 +6949,6 @@
     "schemaVersion": 2,
     "country": "uk",
     "retailer": "lidl-uk",
-    "observedAt": "2026-12-15T18:58:46.596275+00:00"
+    "observedAt": "2026-12-16T03:48:26.733306+00:00"
   }
 ]
