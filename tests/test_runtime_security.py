@@ -30,7 +30,11 @@ class RuntimeSecurityTests(unittest.TestCase):
         self.assertFalse(any("emSign ECC Root CA - G3" in subject for subject in subjects))
 
     def test_all_python_workflows_use_shared_secure_setup(self):
-        for name in ("ci.yml", "verify_plus.yaml", "verify_tesco.yaml", "update_stores.yaml"):
+        ci = (ROOT / ".github/workflows/ci.yml").read_text()
+        self.assertRegex(ci, r"ComPears/automation/\.github/workflows/python-ci\.yml@[a-f0-9]{40}")
+        self.assertIn("needs: shared_ci", ci)
+        self.assertIn('run: test "$RESULT" = success', ci)
+        for name in ("verify_plus.yaml", "verify_tesco.yaml", "update_stores.yaml"):
             workflow = (ROOT / ".github/workflows" / name).read_text()
             self.assertIn("uses: ./.github/actions/setup-secure-runtime", workflow)
             self.assertNotIn("uses: actions/setup-python", workflow)

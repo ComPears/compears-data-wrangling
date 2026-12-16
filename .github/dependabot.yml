@@ -1,25 +1,41 @@
+# Generated from ComPears/automation policy/dependabot.json; edit the shared policy, not this file.
 version: 2
 updates:
   - package-ecosystem: pip
-    directory: "/"
+    directory: /
     schedule:
       interval: weekly
       day: monday
-      time: "06:00"
+      time: 06:00
       timezone: America/Chicago
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 3
     groups:
-      python-dependencies:
+      routine-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
+      security-updates:
+        applies-to: security-updates
         patterns:
           - "*"
   - package-ecosystem: github-actions
-    directory: "/"
+    directory: /
     schedule:
       interval: weekly
       day: monday
-      time: "06:30"
+      time: 06:30
       timezone: America/Chicago
+    open-pull-requests-limit: 3
     groups:
-      github-actions:
+      routine-actions:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
+      security-updates:
+        applies-to: security-updates
         patterns:
           - "*"

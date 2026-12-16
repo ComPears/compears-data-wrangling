@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
   schedule:
     - cron: '0 6 * * 1'
 
@@ -13,20 +12,20 @@ permissions:
   security-events: write
 
 jobs:
+  shared_scan:
+    name: Shared security scan
+    uses: ComPears/automation/.github/workflows/codeql.yml@e27b57eb4038516d2c8d2569e246f1252d2752b7 # v1.0.0
+    with:
+      language: python
+
   analyze:
     name: Analyze Python
+    needs: shared_scan
+    if: always()
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
-
+    timeout-minutes: 5
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
-      - name: Initialize CodeQL
-        uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
-        with:
-          languages: python
-          build-mode: none
-
-      - name: Analyze
-        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
+      - name: Require successful shared checks
+        env:
+          RESULT: ${{ needs.shared_scan.result }}
+        run: test "$RESULT" = success
