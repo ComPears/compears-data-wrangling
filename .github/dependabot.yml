@@ -11,6 +11,7 @@ updates:
     open-pull-requests-limit: 3
     groups:
       routine-dependencies:
+        applies-to: version-updates
         patterns:
           - "*"
         update-types:
@@ -30,12 +31,13 @@ updates:
     open-pull-requests-limit: 3
     groups:
       routine-actions:
+        applies-to: version-updates
         patterns:
           - "*"
         update-types:
           - minor
           - patch
-      security-updates:
+      security-actions:
         applies-to: security-updates
         patterns:
           - "*"

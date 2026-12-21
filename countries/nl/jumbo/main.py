@@ -19,6 +19,7 @@ def _repo_root():
 _repo_root()
 from category_utils import category_from_url
 from jumbo_api_client import (
+    JumboAccessDenied,
     JumboApiScopeError,
     fetch_category_products,
     product_to_raw_entry,
@@ -136,6 +137,8 @@ def scrape_jumbo_products(link_list) -> None:
                     scrape_with_playwright(link)
             else:
                 scrape_with_playwright(link)
+        except JumboAccessDenied:
+            raise
         except Exception as err:
             msg = f"{type(err).__name__}: {err}"
             print(f"❌ Failed to scrape {link}: {msg}")

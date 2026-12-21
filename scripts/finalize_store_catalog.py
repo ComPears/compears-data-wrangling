@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT))
 
 from config.paths import store_config, store_dir
 from scripts.catalog_health import analyze_catalog
-from scripts.catalog_count_policy import count_change_errors
+from scripts.catalog_count_policy import count_change_errors, reference_count
 from scripts.sanitize_all_stores import sanitize_file
 from scripts.validate_products import validate_file, quantity_coverage_messages
 
@@ -47,12 +47,13 @@ def finalize(country: str, store: str, catalog: Path, previous: Path | None,
     stats = sanitize_file(country, store, str(catalog), observed_at=observed_at)
     health, quality, errors = evaluate_catalog(country, store, catalog)
     if previous and previous.is_file():
-        rows = json.loads(previous.read_text(encoding="utf-8"))
+        raw = previous.read_bytes()
+        rows = json.loads(raw)
         # Compare like-for-like canonical snapshots, not legacy schema counts.
         if isinstance(rows, list) and rows and all(
             isinstance(row, dict) and row.get("schemaVersion") == 2 for row in rows
         ):
-            errors.extend(count_change_errors(len(rows), quality["total"]))
+            errors.extend(count_change_errors(reference_count(country, store, raw, len(rows)), quality["total"]))
     result = {"country": country, "store": store, "sanitization": stats,
               "health": health, "quality": quality, "errors": errors}
     report_path.parent.mkdir(parents=True, exist_ok=True)

@@ -58,6 +58,10 @@ class JumboApiError(RuntimeError):
     """Raised when the Jumbo GraphQL API returns an error response."""
 
 
+class JumboAccessDenied(JumboApiError):
+    """Stop the store job rather than repeatedly contacting a blocked service."""
+
+
 class JumboApiScopeError(JumboApiError):
     """Raised when GraphQL returns an implausibly broad result set."""
 
@@ -85,9 +89,11 @@ def _graphql_request(body: dict[str, Any]) -> Any:
                 raise last_error
             return payload.get("data")
         except urllib.error.HTTPError as err:
-            detail = err.read().decode("utf-8", errors="replace")
+            if err.code in {401, 403, 429}:
+                raise JumboAccessDenied(f"Jumbo refused access (HTTP {err.code}); stopping store") from err
+            detail = err.read(1024).decode("utf-8", errors="replace")
             last_error = JumboApiError(f"HTTP {err.code}: {detail[:300]}")
-            if err.code in {429, 500, 502, 503, 504} and attempt < MAX_RETRIES:
+            if err.code in {500, 502, 503, 504} and attempt < MAX_RETRIES:
                 time.sleep(RETRY_DELAY * attempt)
                 continue
             raise last_error from err
