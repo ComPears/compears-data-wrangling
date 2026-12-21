@@ -41,7 +41,7 @@ SHARED_DIR = Path(__file__).resolve().parent
 if str(SHARED_DIR) not in sys.path:
     sys.path.insert(0, str(SHARED_DIR))
 
-from seed_queries import SEED_QUERIES  # noqa: E402
+from countries.uk._shared.seed_queries import SEED_QUERIES  # noqa: E402
 from uk_product import parse_gbp_price, raw_product  # noqa: E402
 
 

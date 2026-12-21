@@ -164,3 +164,13 @@ their underlying source-access problems are not repaired by this change.
 These are local verification results, not a production publication. GitHub CI,
 the live Tesco verification, and CodeQL must run on the PR; the two existing
 postcode-logging alerts can close after the fixed code is scanned on main.
+
+### Public prices and retailer access
+
+Run from the repo root, after the normal Python bootstrap:
+
+- `python scripts/check_public_prices.py` samples a single public page each from EDEKA24, Penny and Lidl NL, and reports sanitized rows and usable quantities. No publication or tracked snapshots are written.
+- `python scripts/check_public_prices.py --full-de penny` and `python scripts/check_public_prices.py --full-de edeka` run the configured queries and catalog quality gates in temporary storage against the previous checkout. Do not set DE_MAX_QUERIES for a full check.
+- The Penny adapter accepts only unconditional, dated German OfferCatalog prices with explicit quantities. Its first comparison uses the reviewed count (138), only when the old 64-row search snapshot matches the migration digest. Subsequent runs compare with the actual prior feed. Deploy the backend expiry reader before publishing these offers.
+- EDEKA24 search cards require the add-to-cart action and an exact shelf price, never the per-unit reference price. Temporary network failures use bounded retries. A denied request is not retried through another identity.
+- A 401/403 or sustained rate limit from Jumbo, ASDA or REWE is not evidence that the retailer has zero prices. Check the store status and acquisition logs. Use the existing last-good freshness window; after expiry the store stays unavailable. Obtain an authorized feed if the retailer keeps denying access. Never mark retained rows fresh, lower quality floors, or import a diagnostic sample to unblock publication.

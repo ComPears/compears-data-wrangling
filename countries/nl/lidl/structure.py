@@ -18,10 +18,7 @@ def _repo_root():
 
 _repo_root()
 from category_utils import structured_with_category
-
-# Load input data
-with open("lidl.json", "r", encoding="utf-8") as f:
-    data = json.load(f)
+from data_contract import parse_quantity
 
 # Patterns
 offer_keywords = [
@@ -68,6 +65,15 @@ def parse_entry(entry):
     offer_lines, size, price = [], "", ""
 
     # Join everything for pattern matching
+    if entry.get("grid_price") and raw_lines:
+        # Keep pack, shelf price and name independent (including integer prices).
+        pack = parse_quantity(str(entry.get("packaging") or "")) or parse_quantity(raw_lines[0])
+        return structured_with_category(entry, {
+            "n": raw_lines[0], "p": entry["grid_price"], "o": "",
+            "s": pack["display"] if pack else "", "l": entry.get("image") or "",
+            "i": entry.get("productUrl") or "",
+        })
+
     full_text = " ".join(raw_lines)
 
     # 1. Extract offer lines
@@ -137,9 +143,8 @@ def parse_entry(entry):
         },
     )
 
-structured = [parse_entry(entry) for entry in data]
-
-with open("lidl_structured.json", "w", encoding="utf-8") as f:
-    json.dump(structured, f, indent=2, ensure_ascii=False)
-
-print("✅ Done! Saved to 'lidl_structured.json'")
+if __name__ == "__main__":
+    with open("lidl.json", encoding="utf-8") as f:
+        structured = [parse_entry(entry) for entry in json.load(f)]
+    with open("lidl_structured.json", "w", encoding="utf-8") as f:
+        json.dump(structured, f, indent=2, ensure_ascii=False)

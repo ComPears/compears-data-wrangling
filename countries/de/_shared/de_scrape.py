@@ -42,7 +42,7 @@ if str(SHARED_DIR) not in sys.path:
     sys.path.insert(0, str(SHARED_DIR))
 
 from de_product import parse_eur_price, raw_product  # noqa: E402
-from seed_queries import SEED_QUERIES  # noqa: E402
+from countries.de._shared.seed_queries import SEED_QUERIES  # noqa: E402
 
 
 @dataclass(frozen=True)

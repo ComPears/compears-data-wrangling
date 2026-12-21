@@ -5,15 +5,6 @@ from urllib.parse import parse_qs, urlencode, urlparse, urlunparse
 
 from playwright.sync_api import sync_playwright
 
-from links import (
-    FALLBACK_LEAF_URLS,
-    MAX_OFFSET,
-    OFFSET_STEP,
-    SEED_CATEGORY_URLS,
-    SKIP_MAIN_SLUGS,
-)
-
-
 def _repo_root():
     from pathlib import Path
     import sys
@@ -30,6 +21,13 @@ def _repo_root():
 
 
 _repo_root()
+from countries.nl.lidl.links import (
+    FALLBACK_LEAF_URLS,
+    MAX_OFFSET,
+    OFFSET_STEP,
+    SEED_CATEGORY_URLS,
+    SKIP_MAIN_SLUGS,
+)
 from category_utils import category_from_url
 from scrape_utils import (
     accept_common_cookies,
@@ -143,8 +141,13 @@ def _product_from_grid(data: dict, category: str) -> dict | None:
 
     price_obj = data.get("price") if isinstance(data.get("price"), dict) else {}
     price = price_obj.get("price")
-    if price is None:
+    if (not re.fullmatch(r"\d+(?:\.\d{1,2})?", str(price)) or not 0 < float(price) < 100000
+            or price_obj.get("currencyCode", "EUR") != "EUR"
+            or price_obj.get("variantsHaveDifferentPrices")):
         return None
+    packaging = price_obj.get("packaging")
+    path = data.get("canonicalUrl") or ""
+    url = f"https://www.lidl.nl{path}" if re.fullmatch(r"/p/[\w-]+/p\d+", path) else ""
 
     image = None
     image_v1 = data.get("image_V1")
@@ -163,6 +166,9 @@ def _product_from_grid(data: dict, category: str) -> dict | None:
 
     return {
         "raw_text": f"{title}\n{price}",
+        "grid_price": f"{float(price):.2f}",
+        "packaging": packaging.get("text") if isinstance(packaging, dict) else "",
+        "productUrl": url,
         "image": image,
         "category": category,
         "barcode": barcode,

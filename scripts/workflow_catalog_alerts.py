@@ -16,7 +16,7 @@ ROOT_HINT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT_HINT))
 
 from config.paths import ROOT, all_catalog_paths, catalog_rel_path, store_config
-from scripts.catalog_count_policy import MAX_DROP_RATIO, MAX_GROWTH_RATIO, count_change_errors
+from scripts.catalog_count_policy import MAX_DROP_RATIO, MAX_GROWTH_RATIO, count_change_errors, reference_count
 
 BASELINE_PATH = ROOT / "data-quality-report.json"
 SCRAPE_STATUS_DIR = ROOT / "reports" / "scrape-status"
@@ -51,7 +51,7 @@ def baseline_counts() -> dict[tuple[str, str], dict[str, int]]:
             except (TypeError, ValueError):
                 versions.append(1)
         git_counts[(country, store)] = {
-            "count": len(rows),
+            "count": reference_count(country, store, result.stdout.encode("utf-8"), len(rows)),
             "schema_version": min(versions, default=1),
         }
     if git_counts:

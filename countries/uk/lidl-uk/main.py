@@ -13,7 +13,7 @@ if str(SHARED) not in sys.path:
 
 from uk_scrape import StoreSearchConfig, quote_query, scrape_store_search  # noqa: E402
 from lidl_products import extract_lidl_products  # noqa: E402
-from seed_queries import SEED_QUERIES  # noqa: E402
+from countries.uk._shared.seed_queries import SEED_QUERIES  # noqa: E402
 
 OUTPUT = Path(__file__).resolve().parent / "lidl_uk.json"
 
