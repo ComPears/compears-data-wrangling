@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      - 'requirements.txt'
       - 'countries/uk/tesco/**'
       - 'countries/uk/_shared/**'
       - 'scripts/verify_tesco_refresh.py'

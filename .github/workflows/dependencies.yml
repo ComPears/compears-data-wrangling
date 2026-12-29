@@ -1,0 +1,31 @@
+name: Guarded dependency updates
+on:
+  workflow_run:
+    workflows: ['Data pipeline CI', 'CodeQL', 'Verify PLUS full refresh', 'Verify Tesco full refresh']
+    types: [completed]
+    branches: ['dependabot/**']
+  workflow_dispatch:
+    inputs:
+      pull_number:
+        type: string
+        description: Existing Dependabot PR number
+        required: true
+      apply:
+        type: boolean
+        description: Merge if eligible and enabled
+        default: false
+permissions: {}
+concurrency:
+  group: dependency-gate-${{ github.event.workflow_run.head_sha || inputs.pull_number }}
+  cancel-in-progress: false
+jobs:
+  gate:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      statuses: read
+    uses: ComPears/automation/.github/workflows/dependency-merge.yml@a6067fdc0bb00850abcdfd699825e62c327c3a0f
+    with:
+      policy_sha: a6067fdc0bb00850abcdfd699825e62c327c3a0f
