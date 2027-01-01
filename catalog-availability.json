@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:34:26.843654+00:00",
+  "generated_at": "2027-01-01T06:51:57.921635+00:00",
   "summary": {
     "available": 12,
     "unavailable": 6
@@ -11,50 +11,50 @@
       "store": "albert-heijn",
       "available": true,
       "reason_codes": [],
-      "products": 31286,
-      "last_successful_at": "2026-12-31T05:12:27.363758+00:00",
-      "available_until": "2027-01-02T05:12:27.363758+00:00",
-      "catalog_sha256": "ae3079235b71e02c8e34be7e56798b557bd9b61a8db88bd07142be535b4566b9"
+      "products": 31194,
+      "last_successful_at": "2027-01-01T05:36:40.775298+00:00",
+      "available_until": "2027-01-03T05:36:40.775298+00:00",
+      "catalog_sha256": "19342382a7a83aa03f1ed2256ea553ff5b44c0a1a1d78e7c1ab11548a14c61be"
     },
     {
       "country": "nl",
       "store": "jumbo",
       "available": true,
       "reason_codes": [],
-      "products": 13389,
-      "last_successful_at": "2026-12-31T05:25:57.212710+00:00",
-      "available_until": "2027-01-02T05:25:57.212710+00:00",
-      "catalog_sha256": "a8ea60d79cdfe6aa5881052bc2db37c7f39492cc1f5e023afba87bd4c4c9d54c"
+      "products": 13374,
+      "last_successful_at": "2027-01-01T05:48:12.808667+00:00",
+      "available_until": "2027-01-03T05:48:12.808667+00:00",
+      "catalog_sha256": "83b37bd4491d2c8a72e3aa63d8124f746c120f0184e580ddbe1c427eae893c73"
     },
     {
       "country": "nl",
       "store": "aldi",
       "available": true,
       "reason_codes": [],
-      "products": 1698,
-      "last_successful_at": "2026-12-31T05:12:46.857084+00:00",
-      "available_until": "2027-01-02T05:12:46.857084+00:00",
-      "catalog_sha256": "951c7d5edef3572d46a286536b61e0b3438b62535f52df62413eac98fbfa9ea4"
+      "products": 1697,
+      "last_successful_at": "2027-01-01T05:37:00.188025+00:00",
+      "available_until": "2027-01-03T05:37:00.188025+00:00",
+      "catalog_sha256": "c18c548030e1b71819f9b017140366e8b185b592749bf74c21d6df505accc8d5"
     },
     {
       "country": "nl",
       "store": "dirk",
       "available": true,
       "reason_codes": [],
-      "products": 6812,
-      "last_successful_at": "2026-12-31T05:12:44.301609+00:00",
-      "available_until": "2027-01-02T05:12:44.301609+00:00",
-      "catalog_sha256": "cd8d2ca2924144c44d605bddf85c28056fef61b8d30209719d71ecfc6cdb42b8"
+      "products": 6817,
+      "last_successful_at": "2027-01-01T05:37:11.135961+00:00",
+      "available_until": "2027-01-03T05:37:11.135961+00:00",
+      "catalog_sha256": "ea65a0c2cdfc8dd34d4530cb6e0a700af7913f35917efb1b3cedb0ef3fedb30d"
     },
     {
       "country": "nl",
       "store": "lidl",
       "available": true,
       "reason_codes": [],
-      "products": 934,
-      "last_successful_at": "2026-12-31T05:12:43.671891+00:00",
-      "available_until": "2027-01-02T05:12:43.671891+00:00",
-      "catalog_sha256": "9d287c0379d7e81a8c42d57cc25924cea6984888a836897d6046027b0d5f1d9e"
+      "products": 933,
+      "last_successful_at": "2027-01-01T05:37:03.560183+00:00",
+      "available_until": "2027-01-03T05:37:03.560183+00:00",
+      "catalog_sha256": "20021551e17ae2c31b56f062cf6e498fe34092fc41cf3e9af28fa686d9435144"
     },
     {
       "country": "nl",
@@ -73,10 +73,10 @@
       "store": "plus",
       "available": true,
       "reason_codes": [],
-      "products": 15572,
-      "last_successful_at": "2026-12-31T05:12:57.082681+00:00",
-      "available_until": "2027-01-02T05:12:57.082681+00:00",
-      "catalog_sha256": "4d241ba5e32c9615410c2808087fa723856680bfeda567299990752dc7e25252"
+      "products": 15454,
+      "last_successful_at": "2027-01-01T05:36:57.283839+00:00",
+      "available_until": "2027-01-03T05:36:57.283839+00:00",
+      "catalog_sha256": "5d29653082ffd1a2b3d64899f84b77dcccbb774230c5b948cc45959b4c90d80b"
     },
     {
       "country": "de",
@@ -108,20 +108,20 @@
       "store": "lidl-de",
       "available": true,
       "reason_codes": [],
-      "products": 386,
-      "last_successful_at": "2026-12-31T05:39:49.677659+00:00",
-      "available_until": "2027-01-02T05:39:49.677659+00:00",
-      "catalog_sha256": "9a17bde58b598f5dd82d5b5b208a0ff9e1c57bc4ed6d3aaee3cb89b78de9033b"
+      "products": 402,
+      "last_successful_at": "2027-01-01T06:03:47.804081+00:00",
+      "available_until": "2027-01-03T06:03:47.804081+00:00",
+      "catalog_sha256": "085b2d5a754ab0791e87a4274f9f807537caf17875a6041a8224ba8f64c858de"
     },
     {
       "country": "de",
       "store": "aldi-sud",
       "available": true,
       "reason_codes": [],
-      "products": 1252,
-      "last_successful_at": "2026-12-31T05:49:27.553707+00:00",
-      "available_until": "2027-01-02T05:49:27.553707+00:00",
-      "catalog_sha256": "2e3db782bd6383a9b7621597c911db3a38e2ac1281d37e1b0a0d948e260a27db"
+      "products": 1237,
+      "last_successful_at": "2027-01-01T06:07:05.360222+00:00",
+      "available_until": "2027-01-03T06:07:05.360222+00:00",
+      "catalog_sha256": "15ce0bc5364feb291c9c483fbb2cbb7bca1279f76806b86c76bec02b237a6268"
     },
     {
       "country": "de",
@@ -140,20 +140,20 @@
       "store": "tesco",
       "available": true,
       "reason_codes": [],
-      "products": 2055,
-      "last_successful_at": "2026-12-31T05:27:26.789881+00:00",
-      "available_until": "2027-01-07T05:27:26.789881+00:00",
-      "catalog_sha256": "ec8925a328208f1c30ff796608f29e8b8c19f6ac925545ecce4562326215a2ca"
+      "products": 2043,
+      "last_successful_at": "2027-01-01T05:51:22.666260+00:00",
+      "available_until": "2027-01-08T05:51:22.666260+00:00",
+      "catalog_sha256": "0256b7e6da93f9573aa8d06e4d7ae69d8236db5e82fee9b0c9b98d6304023884"
     },
     {
       "country": "uk",
       "store": "sainsburys",
       "available": true,
       "reason_codes": [],
-      "products": 2291,
-      "last_successful_at": "2026-12-31T05:27:39.305230+00:00",
-      "available_until": "2027-01-07T05:27:39.305230+00:00",
-      "catalog_sha256": "92d9d353fb669ed0415103ac027005fe3d90812d0f775fbaa663c8e70d8b0863"
+      "products": 2280,
+      "last_successful_at": "2027-01-01T05:52:10.396053+00:00",
+      "available_until": "2027-01-08T05:52:10.396053+00:00",
+      "catalog_sha256": "40de9bb59a013293655700f4f39fcc6502d960b51f627e9012e2ea77184ccf1e"
     },
     {
       "country": "uk",
@@ -172,10 +172,10 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1446,
-      "last_successful_at": "2026-12-31T05:32:19.276559+00:00",
-      "available_until": "2027-01-02T05:32:19.276559+00:00",
-      "catalog_sha256": "71ddd2609f44fcd791aa0eb2491d5a27608e8674608b7011d21e2cf45f0bb9a7"
+      "products": 1430,
+      "last_successful_at": "2027-01-01T05:57:34.664935+00:00",
+      "available_until": "2027-01-03T05:57:34.664935+00:00",
+      "catalog_sha256": "812bcecb9eb583327a1d8db1c4250ec88e60b8a856e446b2bb665055a22475e2"
     },
     {
       "country": "uk",
@@ -183,9 +183,9 @@
       "available": true,
       "reason_codes": [],
       "products": 1424,
-      "last_successful_at": "2026-12-31T05:33:17.252031+00:00",
-      "available_until": "2027-01-02T05:33:17.252031+00:00",
-      "catalog_sha256": "edb174c7416737bc9570274b256938eb25d4c210b4a3092fccb47b698bf95a4f"
+      "last_successful_at": "2027-01-01T05:58:04.600037+00:00",
+      "available_until": "2027-01-03T05:58:04.600037+00:00",
+      "catalog_sha256": "953fcbaf74212d3d6bd155d2c6dcff8b5c3fb830484414f866feb9f30fc882b7"
     },
     {
       "country": "uk",
